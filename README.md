@@ -1,10 +1,9 @@
 <h1 align="center">Hi, I'm bakeery</h1>
-<h3 align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://latex.codecogs.com/svg.image?\Large\color{white}\text{State}&space;=&space;\text{SOC&space;Analyst},\quad&space;\frac{d(\text{Role})}{dt}&space;\to&space;\text{Security&space;Engineering}">
-    <img alt="State = SOC Analyst, d(Role)/dt -> Security Engineering" src="https://latex.codecogs.com/svg.image?\Large\text{State}&space;=&space;\text{SOC&space;Analyst},\quad&space;\frac{d(\text{Role})}{dt}&space;\to&space;\text{Security&space;Engineering}">
-  </picture>
-</h3>
+<h3 align="center">Career Trajectory</h3>
+
+$$
+\text{State} = \text{SOC Analyst}, \quad \frac{d(\text{Role})}{dt} \to \text{Security Engineering}
+$$
 
 <p align="center">
   Detection • Incident Response • Digital Forensics • Security Automation
