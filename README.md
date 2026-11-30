@@ -41,14 +41,13 @@ If consistency is zero, everything else is zero. That is the term I protect the 
 - Automating repetitive SOC tasks
 - Turning what I learn in investigations into better detections
 
----
-
+<!-- 
 ## What I'm Working On Now
 
 - **[DFIR and Incident Response Handbook](https://github.com/ethic-bakeery/Desktop-DFIR-and-Incident-Response-Handbook)**: a practical desktop reference for responders
 - Deepening my skills in **detection engineering and security automation**
 
-<!-- EDIT: Keep this list honest and short. Only list what you are actively doing this month. Replace stale items. -->
+EDIT: Keep this list honest and short. Only list what you are actively doing this month. Replace stale items. -->
 
 ---
 
